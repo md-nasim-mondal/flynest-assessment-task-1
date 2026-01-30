@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 interface EnvConfig {
-  PORT: string;
+  PORT?: string;
   DB_URL: string;
   NODE_ENV: "development" | "production";
   FRONTEND_URL: string;
@@ -11,7 +11,6 @@ interface EnvConfig {
 
 const loadEnvVariables = (): EnvConfig => {
   const requiredEnvVariables: string[] = [
-    "PORT",
     "DB_URL",
     "NODE_ENV",
     "FRONTEND_URL",
