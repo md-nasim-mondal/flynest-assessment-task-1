@@ -2,6 +2,11 @@
 
 A full-stack Task Management Application built with the MERN stack (MongoDB, Express, React, Node.js).
 
+## Live Demo
+
+- **Frontend Deployed Link**: [https://flynest-assessment-task-1.vercel.app](https://flynest-assessment-task-1.vercel.app)
+- **Backend Deployed Link**: [https://flynest-assessment-task-1-server.vercel.app](https://flynest-assessment-task-1-server.vercel.app)
+
 ## Features
 
 - **Task Management**: Create, Read, Update, and Delete (CRUD) tasks.
